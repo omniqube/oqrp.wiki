@@ -197,4 +197,4 @@ Location: Scripts/oqrp/Data/Maps
 > Saves the contents of a given grid data structure into a file. Customizable alternative to ds_map_write.
 
 ### ds_map_mirror(id)
-Exchanges map keys with map values.
+> Exchanges map keys with map values.

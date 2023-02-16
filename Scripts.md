@@ -79,12 +79,29 @@ Location: Scripts/oqrp/Data/Grids
 
 ### ds_grid_get_bicubic(grid, x, y)
 > Returns the bicubic interpolation of the sixteen grid cells surrounding the given fractional coordinate. Samples taken outside of grid are treated as zero.
+
 > ![image](https://user-images.githubusercontent.com/62673478/219242358-2fb358b0-dec8-4161-9a0a-e07833b987f0.png) ![image](https://user-images.githubusercontent.com/62673478/219242481-dd4f7cb6-a874-4739-bfc8-2b829ee4dabd.png)
 
 ### ds_grid_get_bilinear(grid, x, y)
 > Returns the bilinear interpolation of the four grid cells surrounding a given fractional coordinate. Samples taken outside of grid are treated as zero.
+
 > ![image](https://user-images.githubusercontent.com/62673478/219242881-6eb60da0-1255-403e-93b6-932cb8150580.png) ![image](https://user-images.githubusercontent.com/62673478/219242956-de612012-2ae8-4d84-8824-0ea115c06b30.png)
 
 ### ds_grid_mirror(grid, horiz, vert)
 > Rearranges the elements of a given grid by mirroring horizontally and/or vertically.
+
 > ![image](https://user-images.githubusercontent.com/62673478/219243286-9abe2283-bf13-4917-a19a-ae0d52e4f75d.png)
+
+### ds_grid_swap_columns(grid, col1, col2)
+> Exchanges the contents of two entire grid columns.
+
+### ds_grid_swap_rows(grid, row1, row2)
+> Exchanges the contents of two entire grid rows.
+
+### ds_grid_translate(grid, horiz, vert)
+> Shifts the contents of a grid by a given number of rows and columns. The contents are shifted so that they wrap around to the opposite side of the grid data structure.
+
+> ![image](https://user-images.githubusercontent.com/62673478/219244580-cd3ca85a-e862-4395-976a-d3e7e25449b1.png)
+
+
+
